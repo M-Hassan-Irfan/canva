@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Open Canva</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #00b2ff, #003366);
+      font-family: Arial, sans-serif;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      background-color: #00b2ff;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background-color: #0088cc;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <button onclick="openCanva()">Open Canva</button>
+
+  <script>
+    function openCanva() {
+      window.open("https://www.canva.com", "_blank");
+    }
+  </script>
+</body>
+</html>
